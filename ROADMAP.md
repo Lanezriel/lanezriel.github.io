@@ -8,7 +8,7 @@ Status legend: ✅ done · 🟡 partial · ⬜ to do
 | M1 | Scroll-driven camera path, stops, nav, landing → Home | ✅ |
 | M2 | Particle objects (M2a–M2f) | 🟡 done except the CV file (M2e) |
 | M3 | Content, i18n, groups | 🟡 done except the review of the French text |
-| M4 | Performance, fallbacks, deployment, docs | 🟡 done except deployment (GitHub repo + Pages workflow), CI and the real-device pass |
+| M4 | Performance, fallbacks, deployment, docs | 🟡 done except CI and the real-device pass |
 
 ---
 
@@ -200,11 +200,11 @@ Already done during M2d and earlier:
   - Keyboard walk-through: logical order, visible focus everywhere. Contrast: card text ≥ 6:1 over the particles (95th percentile of the background, desktop and mobile).
   - ⬜ Manual screen-reader pass on devices (VoiceOver, TalkBack).
 - ✅ **SEO/social extras.** `og:image` (`public/og-image.png`, 1200×630, regenerated from the landing with `npm run og-image`) with its size and alt, `twitter:card` = `summary_large_image`, `robots.txt`, `sitemap.xml` (root URL only: `?lang=` URLs share the root's canonical), and a `<noscript>` message with links (the boot loader is hidden without JS).
-- ⬜ **Deployment setup.** The canonical URL targets `https://lanezriel.github.io/`. Steps:
+- ✅ **Deployment setup.** The canonical URL targets `https://lanezriel.github.io/`. Steps:
   - ✅ local git repo (branch `main`, first commit; `.gitignore` excludes `node_modules/`, `dist/`, `screenshots/`, `test-results/` and the prototype HTML files);
-  - create the GitHub repo `lanezriel.github.io` and push;
-  - add a GitHub Pages workflow (`.github/workflows/deploy.yml`: `npm ci` → `npm run build` → deploy `dist/`);
-  - check `base` in `vite.config.ts` (`/` for a user site).
+  - ✅ GitHub repo `Lanezriel/lanezriel.github.io` (remote `origin`);
+  - ✅ GitHub Pages workflow (`.github/workflows/deploy.yml`, on push to `main` or manual: `npm ci` → `npm run check` → `npm run build` → deploy `dist/`); the repo's Pages source must be "GitHub Actions";
+  - ✅ `base` in `vite.config.ts` is `/` (user site).
 - ✅ **Pre-publish cleanup.** Removed `assets/portrait.svg`, `PORTRAIT` in `content/visuals.ts`, the `portrait` / `bust` generators and their `SHAPES` entries, plus what only they used (the image `lines` sampling and thinning, the `crisp` flag).
 - ⬜ **CI checks (optional).** Run `npm run check` and `npm run build` on push. Playwright is optional because it is slow.
 - ✅ **README.md.** Overview, stack, commands, layout, content editing, adding a shape / stop / language, debug panel, quality tiers and a device checklist, robustness and accessibility, tests, deployment.
@@ -212,6 +212,6 @@ Already done during M2d and earlier:
 ## Suggested order for what's left
 
 1. M3: review the French text.
-2. M4: GitHub repo `lanezriel.github.io` + push, GitHub Pages workflow, CI checks (`npm run check`, `npm run build`, Playwright).
+2. M4: CI checks (`npm run check`, `npm run build`, Playwright).
 3. M4: performance check on real devices and a manual screen-reader pass (README checklist).
 4. Optional: more project links/images, live reduced-motion updates.

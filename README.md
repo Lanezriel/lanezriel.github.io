@@ -127,4 +127,6 @@ The tests start the dev server on port 5199 (or reuse a running one). The first 
 
 ## Deployment
 
-The site is static: `npm run build` outputs `dist/`, served at the root of `https://lanezriel.github.io/` (`base: '/'` in `vite.config.ts`). The canonical URL, `og:image`, `robots.txt` and `sitemap.xml` all point to that domain; update them if it changes. After changing the landing's look, regenerate the social preview with `npm run og-image`.
+The site is static: `npm run build` outputs `dist/`, served at the root of `https://lanezriel.github.io/` (`base: '/'` in `vite.config.ts`).
+
+Every push to `main` deploys it: [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) runs `npm ci`, `npm run check` and `npm run build`, then publishes `dist/` to GitHub Pages. It can also be started by hand from the repo's **Actions** tab. One-time setup: in the repo's **Settings → Pages**, set **Source** to **GitHub Actions**. The canonical URL, `og:image`, `robots.txt` and `sitemap.xml` all point to that domain; update them if it changes. After changing the landing's look, regenerate the social preview with `npm run og-image`.
