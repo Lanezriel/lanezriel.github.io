@@ -1,0 +1,11 @@
+node_modules
+dist
+screenshots
+test-results
+playwright-report
+.DS_Store
+*.log
+
+# Design prototypes (local reference only)
+/Landing prototype · B Ocean _ A Ribbons.html
+/journey-prototype.html

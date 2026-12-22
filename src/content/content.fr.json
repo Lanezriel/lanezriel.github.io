@@ -1,0 +1,308 @@
+{
+  "meta": {
+    "title": "Dimitri Delbrouck · Développeur",
+    "description": "Portfolio de Dimitri Delbrouck, développeur qui crée des expériences web lumineuses et accessibles."
+  },
+  "person": {
+    "name": "Dimitri Delbrouck",
+    "role": "Développeur fullstack"
+  },
+  "ui": {
+    "skipToContent": "Aller au contenu",
+    "enter": "Entrer",
+    "skipIntro": "ou aller directement à une section",
+    "navLabel": "Sections",
+    "groupCount": "{count} éléments",
+    "backTo": "Retour à « {stop} »",
+    "backHint": "Cliquez sur l’icône ou appuyez sur Échap pour revenir",
+    "backHintTouch": "Touchez l’icône pour revenir",
+    "opensNewTab": "s’ouvre dans un nouvel onglet",
+    "copyAction": "copier dans le presse-papiers",
+    "downloadAction": "télécharger",
+    "copied": "Copié",
+    "copyFailed": "Copie impossible, sélectionnez plutôt l’adresse",
+    "comingSoon": "Bientôt disponible",
+    "visit": "Visiter",
+    "language": "Langue"
+  },
+  "stops": {
+    "home": {
+      "label": "Accueil"
+    },
+    "about": {
+      "label": "À propos",
+      "lead": "Qui je suis, comment je travaille et ce que je fais loin de l’écran.",
+      "listLabel": "À propos de moi"
+    },
+    "career": {
+      "label": "Parcours",
+      "lead": "Où j’ai travaillé et ce que j’y ai construit.",
+      "listLabel": "Expériences",
+      "kidCount": "{count} projets"
+    },
+    "skills": {
+      "label": "Compétences",
+      "lead": "Ce que je maîtrise.",
+      "listLabel": "Compétences"
+    },
+    "projects": {
+      "label": "Projets",
+      "lead": "Ce que j’ai construit sur mon temps libre, et le genre de projet que je veux réaliser ensuite.",
+      "listLabel": "Projets"
+    },
+    "contact": {
+      "label": "Contact",
+      "lead": "Parlons-en : e-mail, LinkedIn, GitHub ou mon CV.",
+      "listLabel": "Liens de contact"
+    }
+  },
+  "levels": {
+    "daily": "Au quotidien",
+    "experienced": "Confirmé",
+    "familiar": "Notions"
+  },
+  "items": {
+    "profile": {
+      "title": "Profil",
+      "detail": "Je suis Dimitri, développeur fullstack basé en Belgique. Ces dernières années, j’ai développé des applications métier de bout en bout, de la base de données à l’interface. Ce qui me motive : transformer des besoins complexes en outils simples à utiliser."
+    },
+    "approach": {
+      "title": "Approche",
+      "detail": "Je commence par comprendre les personnes qui utiliseront ce que je construis, puis j’avance par petites étapes testées. Je tiens à un code propre et lisible, à l’accessibilité et à la performance, car ce sont eux qui font durer un produit. Seul ou en équipe, j’aime prendre un problème en main du début à la fin."
+    },
+    "beyond-code": {
+      "title": "Au-delà du code",
+      "detail": "Je suis curieux de nature et j’apprends toujours quelque chose de nouveau. J’aime les expériences comme ce portfolio, où le code rencontre le visuel. À côté de ça, j’aime la lecture, la musique, les jeux vidéo et explorer de nouvelles idées."
+    },
+    "mind-technology": {
+      "title": "Mind Technology",
+      "subtitle": "Janvier 2021 – aujourd’hui",
+      "meta": "Développeur fullstack, consultant et innovateur",
+      "detail": "J’ai travaillé sur différents projets internes, suivi des formations sur l’innovation et travaillé comme consultant pour des clients.",
+      "tags": [
+        "React",
+        "Vue",
+        "Nuxt",
+        "Node",
+        "Prisma",
+        "Python",
+        "Django",
+        "Git"
+      ]
+    },
+    "infrabel": {
+      "title": "Infrabel",
+      "subtitle": "Avril 2022 – aujourd’hui"
+    },
+    "infrabel-1": {
+      "title": "Application de gestion de projets",
+      "meta": "Développeur fullstack, seul · Avril 2022 – avril 2026",
+      "detail": "J’ai développé et maintenu une application de gestion de projets en tant que seul développeur pendant 4 ans, en la faisant passer de Vue 2 à Vue 3, puis à Svelte. Elle permettait notamment de notifier les utilisateurs lorsqu’un rôle leur était attribué, de gérer les tâches et les échéances, et de générer des rapports.",
+      "tags": [
+        "Vue",
+        "Svelte",
+        "TypeScript",
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "OpenShift",
+        "Git",
+        "GitLab"
+      ]
+    },
+    "infrabel-2": {
+      "title": "Application de gestion d’actifs",
+      "meta": "Développeur fullstack, en équipe · Avril 2026 – aujourd’hui",
+      "detail": "J’ai rejoint une équipe qui travaille sur une application de gestion d’actifs. L’application intègre des données de différentes sources grâce à un système inspiré de Git pour insérer les données entrantes.",
+      "tags": [
+        "TypeScript",
+        "Angular",
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "Docker",
+        "OpenShift",
+        "AI Coding Agents",
+        "Git",
+        "GitLab"
+      ]
+    },
+    "atlas-copco": {
+      "title": "Atlas Copco",
+      "subtitle": "Juillet 2021 – mars 2022",
+      "meta": "Développeur fullstack, en équipe",
+      "detail": "J’ai rejoint une équipe chargée de l’interface et de la logique d’un système centralisé pour les clients, avec pour objectifs d’améliorer l’expérience utilisateur et d’assurer une intégration fluide avec les services backend.",
+      "tags": [
+        "React",
+        "Redux",
+        "Python",
+        "Django",
+        "Docker",
+        "Qemu",
+        "PostgreSQL",
+        "Git",
+        "BitBucket"
+      ]
+    },
+    "cgi": {
+      "title": "CGI",
+      "subtitle": "Février 2018 – août 2020"
+    },
+    "cgi-1": {
+      "title": "Application d’indicateurs et d’analyse de tests",
+      "meta": "Développeur fullstack, en binôme · Février 2018 – août 2020",
+      "detail": "J’ai créé une application pour suivre les indicateurs de tests et analyser les résultats de leur exécution.",
+      "tags": [
+        "Angular",
+        "TypeScript",
+        "RxJS",
+        "Python",
+        "Pandas",
+        "Django",
+        "Django Channels",
+        "MySQL",
+        "Git"
+      ]
+    },
+    "cgi-2": {
+      "title": "Interface de préparation de campagnes de tests",
+      "meta": "Développeur de scripts, seul · Février 2018 – août 2020",
+      "detail": "J’ai développé une interface pour préparer les campagnes de tests : réglage des paramètres et gestion des données de test. Le tout se passait dans un fichier Excel relié à des scripts Python lancés par des macros.",
+      "tags": [
+        "Python",
+        "Pandas",
+        "Excel",
+        "xlWings"
+      ]
+    },
+    "frontend": {
+      "title": "Frontend"
+    },
+    "angular": {
+      "title": "Angular",
+      "detail": "Application d’indicateurs et d’analyse chez CGI, application de gestion d’actifs chez Infrabel.",
+      "tags": [
+        "Angular",
+        "TypeScript",
+        "RxJS"
+      ]
+    },
+    "svelte": {
+      "title": "Svelte",
+      "detail": "Migration d’une application de 4 ans de Vue vers Svelte chez Infrabel ; ce portfolio tourne sous Svelte 5.",
+      "tags": [
+        "Svelte",
+        "TypeScript"
+      ]
+    },
+    "vue": {
+      "title": "Vue",
+      "detail": "Migration de Vue 2 vers Vue 3 chez Infrabel, Nuxt pour un projet interne de Mind Technology.",
+      "tags": [
+        "Vue",
+        "VueX",
+        "Nuxt"
+      ]
+    },
+    "backend": {
+      "title": "Backend"
+    },
+    "django": {
+      "title": "Django",
+      "detail": "Le backend de presque tous mes projets depuis 2018, des API REST à Channels.",
+      "tags": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "Django Channels"
+      ]
+    },
+    "fastapi": {
+      "title": "FastAPI",
+      "detail": "Un projet chez Infrabel : des API légères et typées avec FastAPI.",
+      "tags": [
+        "Python",
+        "FastAPI"
+      ]
+    },
+    "databases": {
+      "title": "Bases de données",
+      "detail": "Surtout via l’ORM de Django et Prisma, avec parfois des requêtes SQL écrites à la main.",
+      "tags": [
+        "PostgreSQL",
+        "MySQL",
+        "Oracle",
+        "Django ORM",
+        "Prisma"
+      ]
+    },
+    "creative": {
+      "title": "Création & 3D"
+    },
+    "threejs": {
+      "title": "Three.js",
+      "detail": "Scènes WebGL, particules et shaders, comme ce portfolio.",
+      "tags": [
+        "Three.js",
+        "GLSL"
+      ]
+    },
+    "blender": {
+      "title": "Blender",
+      "detail": "Modélisation et rendu d’éléments 3D."
+    },
+    "godot": {
+      "title": "Godot Engine",
+      "detail": "Petits prototypes de jeux."
+    },
+    "monthly-charges": {
+      "title": "Monthly Charges",
+      "linkLabel": "Ouvrir l’app",
+      "subtitle": "Projet perso · PWA",
+      "detail": "Une application pour suivre les charges à payer chaque mois. On remplit un modèle une fois, chaque nouveau mois part de ce modèle, et chaque mois reste modifiable : on peut y ajouter, modifier ou supprimer des éléments. Un service worker permet de l’installer sur un téléphone et de l’utiliser hors ligne, les données étant gardées dans le stockage local.",
+      "tags": [
+        "Svelte",
+        "PWA",
+        "Service Worker",
+        "Local Storage"
+      ]
+    },
+    "portfolio": {
+      "title": "Ce portfolio",
+      "subtitle": "Projet perso · Vous êtes ici",
+      "detail": "Un voyage sur une mer de particules. Chaque objet est fait de particules WebGL qui quittent le flux et s’assemblent au fil de votre parcours, à partir de formes générées par le code ou tirées de logos SVG. Pensé pour rester rapide et accessible : qualité adaptative, navigation au clavier, textes pour lecteurs d’écran, animations réduites et une version simple sans WebGL.",
+      "tags": [
+        "Svelte",
+        "TypeScript",
+        "Three.js",
+        "GLSL",
+        "Vite"
+      ]
+    },
+    "future-games": {
+      "title": "Jeux vidéo",
+      "subtitle": "Pas encore créé",
+      "detail": "Encore un fantôme, puisqu’il n’existe pas encore. J’aimerais créer des jeux vidéo en 2D et en 3D, avec Three.js, Godot Engine, voire Unreal Engine.",
+      "tags": [
+        "Three.js",
+        "Godot Engine",
+        "Unreal Engine"
+      ]
+    },
+    "email": {
+      "title": "E-mail"
+    },
+    "linkedin": {
+      "title": "LinkedIn",
+      "meta": "in/dimitri-delbrouck"
+    },
+    "github": {
+      "title": "GitHub",
+      "meta": "lanezriel"
+    },
+    "cv": {
+      "title": "CV",
+      "meta": "PDF"
+    }
+  }
+}

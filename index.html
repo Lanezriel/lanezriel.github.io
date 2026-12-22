@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Dimitri Delbrouck · Developer</title>
+    <meta name="description" content="Portfolio of Dimitri Delbrouck, developer crafting luminous, accessible web experiences." />
+    <meta name="theme-color" content="#04050a" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://lanezriel.github.io/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lanezriel.github.io/" />
+    <meta property="og:title" content="Dimitri Delbrouck · Developer" />
+    <meta property="og:description" content="Portfolio of Dimitri Delbrouck, developer crafting luminous, accessible web experiences." />
+    <meta property="og:site_name" content="Dimitri Delbrouck" />
+    <meta property="og:image" content="https://lanezriel.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Dimitri Delbrouck, Fullstack Developer, over a sea of glowing particles" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://lanezriel.github.io/og-image.png" />
+    <noscript>
+      <style>
+        #boot {
+          display: none !important;
+        }
+      </style>
+    </noscript>
+    <!-- Boot loader: painted before any JS; removed by src/lib/boot.ts once the scene shows. -->
+    <style>
+      html {
+        background: #04050a;
+      }
+      #boot {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 1rem;
+        background: #04050a;
+        color: #9fb3c8;
+        font: 0.75rem/1.4 system-ui, -apple-system, 'Segoe UI', Roboto, 'Hiragino Sans', 'Yu Gothic UI', sans-serif;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        transition: opacity 0.5s;
+      }
+      #boot.done {
+        opacity: 0;
+        pointer-events: none;
+      }
+      /* Out of sight and of the accessibility tree, but still laid out: a display: none LCP is dropped by Lighthouse. */
+      #boot[hidden] {
+        visibility: hidden;
+      }
+      /* The text shows from the first paint (the page's LCP); the spinner fades in after 300 ms. */
+      #boot .boot-ring {
+        opacity: 0;
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 50%;
+        border: 2px solid rgb(255 255 255 / 0.1);
+        border-top-color: #ffd166;
+        animation:
+          boot-in 0.6s 0.3s forwards,
+          boot-spin 0.9s linear infinite;
+      }
+      @keyframes boot-in {
+        to {
+          opacity: 1;
+        }
+      }
+      @keyframes boot-spin {
+        to {
+          transform: rotate(1turn);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #boot .boot-ring {
+          animation:
+            boot-in 0.6s 0.3s forwards,
+            boot-pulse 1.6s ease-in-out infinite alternate;
+        }
+        @keyframes boot-pulse {
+          from {
+            border-top-color: rgb(255 209 102 / 0.3);
+          }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="boot" role="status">
+      <div class="boot-ring" aria-hidden="true"></div>
+      <span id="boot-text">Loading…</span>
+    </div>
+    <script>
+      // Same order as lib/i18n: ?lang=, saved choice, browser languages, English.
+      (function () {
+        var texts = { en: 'Loading…', fr: 'Chargement…', ja: '読み込み中…' };
+        var pick = new URLSearchParams(location.search).get('lang');
+        try {
+          pick = texts[pick] ? pick : localStorage.getItem('locale');
+        } catch (e) {}
+        if (!texts[pick]) {
+          var langs = navigator.languages || [navigator.language];
+          for (var i = 0; i < langs.length && !texts[pick]; i++) pick = String(langs[i]).toLowerCase().split('-')[0];
+        }
+        document.getElementById('boot-text').textContent = texts[pick] || texts.en;
+      })();
+    </script>
+    <noscript>
+      <div class="noscript">
+        <h1>Dimitri Delbrouck</h1>
+        <p>Fullstack Developer</p>
+        <p>This portfolio needs JavaScript. Please enable it, or find me on <a href="https://www.linkedin.com/in/dimitri-delbrouck">LinkedIn</a> and <a href="https://github.com/lanezriel">GitHub</a>.</p>
+      </div>
+      <style>
+        .noscript {
+          max-width: 36rem;
+          margin: 20vh auto 0;
+          padding: 0 1.5rem;
+          color: #9fb3c8;
+          font: 1rem/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        }
+        .noscript h1 {
+          margin: 0;
+          color: #fff;
+          font-weight: 400;
+          letter-spacing: 0.2em;
+          text-transform: uppercase;
+        }
+        .noscript a {
+          color: #ffd166;
+        }
+      </style>
+    </noscript>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

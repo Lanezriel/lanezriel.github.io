@@ -1,0 +1,180 @@
+:root {
+  color-scheme: dark;
+  --bg: #04050a;
+  --text: #f4f7ff;
+  --text-dim: #c2cbdc;
+  --focus: #ffd98a;
+  /* Accent of the landing and the journey (hover borders, breadcrumb). */
+  --acc: #ffd166;
+  --panel-bg: rgb(6 9 20 / 0.72);
+  --panel-border: rgb(255 255 255 / 0.1);
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+/*
+ * Japanese: Japanese fonts after the Latin ones (Latin words keep their look), Japanese line breaking,
+ * and no wide Latin-style tracking, which breaks up kana and kanji. The name ([data-latin]) keeps its style.
+ */
+:root:lang(ja) {
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN',
+    'Yu Gothic UI', 'Yu Gothic', Meiryo, 'Noto Sans JP', sans-serif;
+  line-break: strict;
+}
+:root:lang(ja) body :not([data-latin]) {
+  letter-spacing: 0.04em !important;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.55;
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+}
+
+h1,
+h2 {
+  line-height: 1.1;
+  margin: 0 0 0.5rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+main:focus {
+  outline: none;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 20;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--text);
+  color: var(--bg);
+  font-weight: 600;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+/* Stops: without the 3D scene, plain sections in a scrolling page. */
+
+.stop {
+  position: relative;
+  min-height: 100svh;
+  padding: 5rem clamp(1.25rem, 5vw, 5rem) 6.5rem;
+  scroll-snap-align: start;
+  /* One stop per gesture, so a mobile fling can't skip stops. */
+  scroll-snap-stop: always;
+}
+
+.crumb {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #d6ebf7;
+  text-shadow: 0 0 12px var(--bg);
+}
+
+.lead {
+  color: var(--text-dim);
+  margin: 0.75rem 0 0;
+  max-width: 32rem;
+}
+
+.visually-hidden,
+[data-scene] .stop .lead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* With the 3D scene: the active stop's label sits top-left under the name (bottom-left, above the
+   nav, on tall screens: thumb reach); the cards float under their objects. */
+[data-scene] .crumb {
+  position: fixed;
+  left: clamp(1.25rem, 5vw, 5rem);
+  top: 3.75rem;
+  z-index: 2;
+}
+
+[data-scene][data-layout='tall'] .crumb {
+  top: auto;
+  bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 4rem);
+}
+
+[data-scene] .stop:not(.active) .crumb {
+  display: none;
+}
+
+/* Landing: the page is locked on it (no scroll) until Enter or a stop is picked; then it leaves the flow. */
+
+html:not([data-intro='journey']) {
+  overflow: hidden;
+  /* A finger dragging on the landing moves the ripple instead of panning/zooming the page. */
+  touch-action: none;
+}
+
+html:not([data-intro='journey']) main > .stop,
+[data-intro='journey'] #home {
+  display: none;
+}
+
+/* With the 3D scene the journey moves one stop per gesture (lib/stepper.ts); the page never scrolls. */
+html[data-scene][data-intro='journey'] {
+  overflow: hidden;
+  touch-action: none;
+}
+
+/* Warm flash at the end of the Enter glide; --flash is driven by the engine. */
+.flash {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  pointer-events: none;
+  background: var(--flash-color, #fff3d6);
+  opacity: var(--flash, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

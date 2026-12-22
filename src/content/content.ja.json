@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "title": "Dimitri Delbrouck · フルスタックエンジニア",
+    "description": "Dimitri Delbrouck のポートフォリオ。光あふれる、アクセシブルな Web 体験をつくる開発者です。"
+  },
+  "person": {
+    "name": "Dimitri Delbrouck",
+    "nameReading": "ディミトリ・デルブルック",
+    "role": "フルスタックエンジニア"
+  },
+  "ui": {
+    "skipToContent": "本文へスキップ",
+    "enter": "はじめる",
+    "skipIntro": "または、セクションへ直接移動",
+    "navLabel": "セクション",
+    "groupCount": "{count}件",
+    "backTo": "{stop} に戻る",
+    "backHint": "アイコンをクリックするか、Esc キーを押すと戻ります",
+    "backHintTouch": "アイコンをタップすると戻ります",
+    "opensNewTab": "新しいタブで開きます",
+    "copyAction": "クリップボードにコピー",
+    "downloadAction": "ダウンロード",
+    "copied": "コピーしました",
+    "copyFailed": "コピーできませんでした。アドレスを選択してください",
+    "comingSoon": "近日公開",
+    "visit": "サイトを開く",
+    "language": "言語"
+  },
+  "stops": {
+    "home": {
+      "label": "ホーム"
+    },
+    "about": {
+      "label": "自己紹介",
+      "lead": "私について、仕事の進め方、そして画面の外で好きなこと。",
+      "listLabel": "自己紹介"
+    },
+    "career": {
+      "label": "経歴",
+      "lead": "これまでの職場と、そこで作ってきたもの。",
+      "listLabel": "職歴",
+      "kidCount": "{count}件のプロジェクト"
+    },
+    "skills": {
+      "label": "スキル",
+      "lead": "得意なこと。",
+      "listLabel": "スキル"
+    },
+    "projects": {
+      "label": "プロジェクト",
+      "lead": "個人で作ったものと、次に作りたいもの。",
+      "listLabel": "プロジェクト"
+    },
+    "contact": {
+      "label": "連絡先",
+      "lead": "メール、LinkedIn、GitHub、または履歴書から、お気軽にご連絡ください。",
+      "listLabel": "連絡先リンク"
+    }
+  },
+  "levels": {
+    "daily": "日常的に使用",
+    "experienced": "使い慣れている",
+    "familiar": "基本的な知識"
+  },
+  "items": {
+    "profile": {
+      "title": "プロフィール",
+      "detail": "ベルギーを拠点とするフルスタックエンジニアのディミトリです。これまで、データベースからインターフェースまで、業務アプリケーションを一貫して開発してきました。複雑なニーズを、シンプルに使えるツールに変えることにやりがいを感じています。"
+    },
+    "approach": {
+      "title": "仕事の進め方",
+      "detail": "まず、私が作るものを使う人たちを理解することから始め、テストを重ねながら小さなステップで改善していきます。製品が長く使われるかどうかを左右するのは、きれいで読みやすいコード、アクセシビリティ、そしてパフォーマンスだと考えています。一人でもチームでも、課題を最初から最後まで責任を持って担当するのが好きです。"
+    },
+    "beyond-code": {
+      "title": "コードの外で",
+      "detail": "好奇心が旺盛で、いつも何か新しいことを学んでいます。このポートフォリオのように、コードとビジュアルが出会う実験が好きです。ほかにも、読書、音楽、ビデオゲーム、そして新しいアイデアを探ることが好きです。"
+    },
+    "mind-technology": {
+      "title": "Mind Technology",
+      "subtitle": "2021年1月 – 現在",
+      "meta": "フルスタックエンジニア・コンサルタント兼イノベーター",
+      "detail": "社内のさまざまなプロジェクトに携わり、イノベーションの研修を受け、コンサルタントとしてクライアントの案件も担当しました。",
+      "tags": [
+        "React",
+        "Vue",
+        "Nuxt",
+        "Node",
+        "Prisma",
+        "Python",
+        "Django",
+        "Git"
+      ]
+    },
+    "infrabel": {
+      "title": "Infrabel",
+      "subtitle": "2022年4月 – 現在"
+    },
+    "infrabel-1": {
+      "title": "プロジェクト管理アプリ",
+      "meta": "フルスタックエンジニア（単独）· 2022年4月 – 2026年4月",
+      "detail": "唯一の開発者として、プロジェクト管理アプリケーションを4年間開発・運用しました。Vue 2 から Vue 3、さらに Svelte へと移行しました。役割が割り当てられた際のユーザーへの通知、タスクと期限の管理、レポートの生成などの機能を備えていました。",
+      "tags": [
+        "Vue",
+        "Svelte",
+        "TypeScript",
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "OpenShift",
+        "Git",
+        "GitLab"
+      ]
+    },
+    "infrabel-2": {
+      "title": "資産管理アプリ",
+      "meta": "フルスタックエンジニア（チーム）· 2026年4月 – 現在",
+      "detail": "資産管理アプリケーションを開発するチームに参加しました。このアプリケーションは、Git のような仕組みを使って、さまざまなソースから受け取ったデータを取り込みます。",
+      "tags": [
+        "TypeScript",
+        "Angular",
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "Docker",
+        "OpenShift",
+        "AI Coding Agents",
+        "Git",
+        "GitLab"
+      ]
+    },
+    "atlas-copco": {
+      "title": "Atlas Copco",
+      "subtitle": "2021年7月 – 2022年3月",
+      "meta": "フルスタックエンジニア（チーム）",
+      "detail": "顧客向けの統合システムの UI とロジックを担当するチームに参加し、ユーザー体験の向上とバックエンドサービスとのスムーズな連携に取り組みました。",
+      "tags": [
+        "React",
+        "Redux",
+        "Python",
+        "Django",
+        "Docker",
+        "Qemu",
+        "PostgreSQL",
+        "Git",
+        "BitBucket"
+      ]
+    },
+    "cgi": {
+      "title": "CGI",
+      "subtitle": "2018年2月 – 2020年8月"
+    },
+    "cgi-1": {
+      "title": "テスト指標・分析アプリ",
+      "meta": "フルスタックエンジニア（2人チーム）· 2018年2月 – 2020年8月",
+      "detail": "テスト指標を追跡し、テストの実行結果を分析するアプリケーションを作成しました。",
+      "tags": [
+        "Angular",
+        "TypeScript",
+        "RxJS",
+        "Python",
+        "Pandas",
+        "Django",
+        "Django Channels",
+        "MySQL",
+        "Git"
+      ]
+    },
+    "cgi-2": {
+      "title": "テストキャンペーン準備ツール",
+      "meta": "スクリプト開発者（単独）· 2018年2月 – 2020年8月",
+      "detail": "テストパラメータの設定やテストデータの管理など、テストキャンペーンを準備するためのインターフェースを開発しました。すべては、マクロから Python スクリプトを呼び出す Excel ファイルの中で動いていました。",
+      "tags": [
+        "Python",
+        "Pandas",
+        "Excel",
+        "xlWings"
+      ]
+    },
+    "frontend": {
+      "title": "フロントエンド"
+    },
+    "angular": {
+      "title": "Angular",
+      "detail": "CGI のテスト指標・分析アプリと、Infrabel の資産管理アプリで使用。",
+      "tags": [
+        "Angular",
+        "TypeScript",
+        "RxJS"
+      ]
+    },
+    "svelte": {
+      "title": "Svelte",
+      "detail": "Infrabel で4年間運用してきたアプリを Vue から Svelte へ移行。このポートフォリオも Svelte 5 で動いています。",
+      "tags": [
+        "Svelte",
+        "TypeScript"
+      ]
+    },
+    "vue": {
+      "title": "Vue",
+      "detail": "Infrabel での Vue 2 から Vue 3 への移行、Mind Technology の社内プロジェクトでの Nuxt。",
+      "tags": [
+        "Vue",
+        "VueX",
+        "Nuxt"
+      ]
+    },
+    "backend": {
+      "title": "バックエンド"
+    },
+    "django": {
+      "title": "Django",
+      "detail": "2018年以降、ほぼすべてのプロジェクトのバックエンド。REST API から Channels まで。",
+      "tags": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "Django Channels"
+      ]
+    },
+    "fastapi": {
+      "title": "FastAPI",
+      "detail": "Infrabel のプロジェクトで、FastAPI を使った軽量で型付きの API を開発。",
+      "tags": [
+        "Python",
+        "FastAPI"
+      ]
+    },
+    "databases": {
+      "title": "データベース",
+      "detail": "主に Django ORM と Prisma を通して使用。SQL スクリプトで直接クエリを書くこともありました。",
+      "tags": [
+        "PostgreSQL",
+        "MySQL",
+        "Oracle",
+        "Django ORM",
+        "Prisma"
+      ]
+    },
+    "creative": {
+      "title": "クリエイティブ & 3D"
+    },
+    "threejs": {
+      "title": "Three.js",
+      "detail": "WebGL のシーン、パーティクル、シェーダー。このポートフォリオもその一つです。",
+      "tags": [
+        "Three.js",
+        "GLSL"
+      ]
+    },
+    "blender": {
+      "title": "Blender",
+      "detail": "3D アセットのモデリングとレンダリング。"
+    },
+    "godot": {
+      "title": "Godot Engine",
+      "detail": "小さなゲームのプロトタイプ。"
+    },
+    "monthly-charges": {
+      "title": "Monthly Charges",
+      "linkLabel": "アプリを開く",
+      "subtitle": "個人プロジェクト · PWA",
+      "detail": "毎月支払う費用を管理するアプリです。一度テンプレートを作成すると、新しい月はそこから始まり、どの月も項目の追加・変更・削除で編集できます。Service Worker によってスマートフォンにインストールでき、データはローカルストレージに保存されるので、オフラインでも使えます。",
+      "tags": [
+        "Svelte",
+        "PWA",
+        "Service Worker",
+        "Local Storage"
+      ]
+    },
+    "portfolio": {
+      "title": "このポートフォリオ",
+      "subtitle": "個人プロジェクト · 現在地",
+      "detail": "パーティクルの海を巡る旅。すべてのオブジェクトは WebGL のパーティクルでできていて、進むにつれて流れから離れ、形を作ります。形はコードで生成したものや、SVG のロゴから抽出したものです。速さとアクセシビリティを重視し、画質の自動調整、キーボード操作、スクリーンリーダー用のテキスト、モーションの軽減、WebGL なしのシンプルな表示に対応しています。",
+      "tags": [
+        "Svelte",
+        "TypeScript",
+        "Three.js",
+        "GLSL",
+        "Vite"
+      ]
+    },
+    "future-games": {
+      "title": "ビデオゲーム",
+      "subtitle": "まだ作っていません",
+      "detail": "まだ存在しないので、今は幽霊のような姿です。Three.js や Godot Engine、さらには Unreal Engine を使って、2D や 3D のビデオゲームを作りたいと思っています。",
+      "tags": [
+        "Three.js",
+        "Godot Engine",
+        "Unreal Engine"
+      ]
+    },
+    "email": {
+      "title": "メール"
+    },
+    "linkedin": {
+      "title": "LinkedIn",
+      "meta": "in/dimitri-delbrouck"
+    },
+    "github": {
+      "title": "GitHub",
+      "meta": "lanezriel"
+    },
+    "cv": {
+      "title": "履歴書",
+      "meta": "PDF"
+    }
+  }
+}

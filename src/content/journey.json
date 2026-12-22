@@ -1,0 +1,78 @@
+{
+  "about": [
+    { "id": "profile", "shape": "fingerprint", "color": "pale", "particles": 1400, "sway": 0.35, "autoOpen": true },
+    { "id": "approach", "shape": "compass", "color": "cool", "particles": 1400, "sway": 0.35 },
+    { "id": "beyond-code", "shape": "book", "color": "warm", "particles": 1400, "sway": 0.35 }
+  ],
+  "career": [
+    { "id": "mind-technology", "logo": "mind-technology", "shape": "ring", "color": "pale", "particles": 1400, "sway": 0.35 },
+    {
+      "id": "infrabel",
+      "logo": "infrabel",
+      "shape": "helix",
+      "color": "cool",
+      "particles": 1400,
+      "sway": 0.35,
+      "kids": [
+        { "id": "infrabel-1", "shape": "grid", "params": { "cols": 8, "rows": 8, "width": 6, "height": 6 } },
+        { "id": "infrabel-2", "shape": "cube" }
+      ]
+    },
+    { "id": "atlas-copco", "logo": "atlas-copco", "shape": "globe", "color": "cool", "particles": 1400, "sway": 0.35 },
+    {
+      "id": "cgi",
+      "logo": "cgi",
+      "shape": "knot",
+      "color": "warm",
+      "particles": 1400,
+      "sway": 0.35,
+      "kids": [
+        { "id": "cgi-1", "shape": "atom" },
+        { "id": "cgi-2", "shape": "wave" }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "frontend",
+      "color": "cool",
+      "particles": 1500,
+      "kids": [
+        { "id": "angular", "logo": "angular", "shape": "atom", "level": "daily", "sway": 0.35 },
+        { "id": "svelte", "logo": "svelte", "shape": "flower", "level": "experienced", "sway": 0.35 },
+        { "id": "vue", "logo": "vue", "shape": "spire", "level": "experienced", "sway": 0.35 }
+      ]
+    },
+    {
+      "id": "backend",
+      "color": "cool",
+      "particles": 1500,
+      "kids": [
+        { "id": "django", "logo": "django", "shape": "cube", "level": "daily", "sway": 0.35 },
+        { "id": "fastapi", "logo": "fastapi", "shape": "ring", "level": "familiar", "sway": 0.35 },
+        { "id": "databases", "shape": "database", "level": "experienced", "sway": 0.35 }
+      ]
+    },
+    {
+      "id": "creative",
+      "color": "warm",
+      "particles": 1500,
+      "kids": [
+        { "id": "threejs", "logo": "threejs", "shape": "galaxy", "level": "experienced", "sway": 0.35 },
+        { "id": "blender", "logo": "blender", "shape": "torus", "level": "familiar", "sway": 0.35 },
+        { "id": "godot", "logo": "godot", "shape": "sphere", "level": "familiar", "sway": 0.35 }
+      ]
+    }
+  ],
+  "projects": [
+    { "id": "monthly-charges", "shape": "phone", "color": "cool", "particles": 1400, "sway": 0.35, "href": "https://lanezriel.github.io/monthly-charges-pwa/" },
+    { "id": "portfolio", "shape": "browser", "color": "warm", "particles": 1600, "sway": 0.35 },
+    { "id": "future-games", "shape": "gamepad", "color": "pale", "ghost": true, "sway": 0.35 }
+  ],
+  "contact": [
+    { "id": "email", "shape": "envelope", "color": "pale", "particles": 1200, "sway": 0.35, "kind": "copy", "value": ["dimitri", ".", "delbrouck", "@", "gmail", ".", "com"] },
+    { "id": "linkedin", "shape": "linkedin", "color": "cool", "particles": 1400, "sway": 0.35, "kind": "link", "href": "https://www.linkedin.com/in/dimitri-delbrouck" },
+    { "id": "github", "shape": "branches", "color": "cool", "particles": 1200, "sway": 0.35, "kind": "link", "href": "https://github.com/lanezriel" },
+    { "id": "cv", "shape": "resume", "color": "warm", "particles": 1200, "sway": 0.35, "kind": "download", "href": "", "filename": "Dimitri-Delbrouck-CV.pdf" }
+  ]
+}
