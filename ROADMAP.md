@@ -7,7 +7,7 @@ Status legend: ✅ done · 🟡 partial · ⬜ to do
 | M0 | Landing ported from the prototype, plus intro reveal (M0b) | ✅ |
 | M1 | Scroll-driven camera path, stops, nav, landing → Home | ✅ |
 | M2 | Particle objects (M2a–M2f) | 🟡 done except the CV file (M2e) |
-| M3 | Content, i18n, groups | 🟡 done except the review of the French text |
+| M3 | Content, i18n, groups | ✅ |
 | M4 | Performance, fallbacks, deployment, docs | 🟡 done except CI and the real-device pass |
 
 ---
@@ -121,7 +121,7 @@ Scope: a stop can mix groups and simple objects, and groups get a composite look
 
 ---
 
-## M3 · Content and i18n 🟡
+## M3 · Content and i18n ✅
 
 ### M3a · Skills content, logos and levels (M3 preparation) ✅
 
@@ -166,11 +166,11 @@ Already done during M2:
 - ✅ **Real content.** About, Career, Skills (M3a), Projects (M3b), Contact and the stop leads; shapes are final.
 - ✅ **Reading order on screen.** Placement follows content order: the near row first, left then right, then the far row (`placeView` in `journey/layout.ts`); a lone last item sits alone at the top. Tall layouts: rows moved apart (`layout.tall.rows` in `JOURNEY_CONFIG`) so the far row's cards no longer cover the near row's objects (e.g. Career on mobile). The Three.js logo is no longer cut at the right edge.
 - 🟡 **Project links (optional).** Links inside `detail` cards are supported (M3b; Monthly Charges has one). Still possible: repo URLs, images, and the portfolio's own repo link once the git repo exists.
-- 🟡 **French and Japanese versions.** `content.fr.json` (vous) and `content.ja.json` (です・ます), registered in `dictionaries` (`lib/i18n/index.svelte.ts`) and type-checked against `Content`. `journey.json` (shapes, logos, links, email parts), tags and product / company / tool names are shared.
+- ✅ **French and Japanese versions.** `content.fr.json` (vous) and `content.ja.json` (です・ます), registered in `dictionaries` (`lib/i18n/index.svelte.ts`) and type-checked against `Content`. `journey.json` (shapes, logos, links, email parts), tags and product / company / tool names are shared.
   - Japanese: the name stays in Latin letters everywhere; the landing shows its katakana reading under it (`person.nameReading`). `:lang(ja)` rules in `app.css` add Japanese fonts after the Latin ones, strict line breaking and tight tracking (the name, `[data-latin]`, keeps its style).
   - Counts keep their number and word together (non-breaking space; `2件` in Japanese). The nav labels never wrap, with tighter spacing on phones up to 440px wide; narrower phones scroll the pill, keeping the current stop in view.
   - ✅ Japanese text reviewed (role: フルスタックエンジニア everywhere).
-  - ⬜ Review the French text.
+  - ✅ French text reviewed.
 - ✅ **Language switcher.** EN / FR / 日本語 in the top-right corner (`LanguageSwitcher.svelte`), shown once the landing is ready and during the journey. A labeled group of buttons with `aria-pressed`, each with its own `lang`. Initial locale: `?lang=` in the URL, else the saved choice (`localStorage`), else `navigator.languages`, else English. Switching saves the choice, updates `?lang=` if present, `<html lang>`, the title and the meta description.
 - ✅ **Projects filter.** Not needed with 3 projects; revisit (groups or a tag filter) if the list grows.
 
@@ -211,7 +211,6 @@ Already done during M2d and earlier:
 
 ## Suggested order for what's left
 
-1. M3: review the French text.
-2. M4: CI checks (`npm run check`, `npm run build`, Playwright).
-3. M4: performance check on real devices and a manual screen-reader pass (README checklist).
-4. Optional: more project links/images, live reduced-motion updates.
+1. M4: CI checks (`npm run check`, `npm run build`, Playwright).
+2. M4: performance check on real devices and a manual screen-reader pass (README checklist).
+3. Optional: more project links/images, live reduced-motion updates.
