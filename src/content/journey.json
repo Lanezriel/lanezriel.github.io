@@ -73,6 +73,6 @@
     { "id": "email", "shape": "envelope", "color": "pale", "particles": 1200, "sway": 0.35, "kind": "copy", "value": ["dimitri", ".", "delbrouck", "@", "gmail", ".", "com"] },
     { "id": "linkedin", "shape": "linkedin", "color": "cool", "particles": 1400, "sway": 0.35, "kind": "link", "href": "https://www.linkedin.com/in/dimitri-delbrouck" },
     { "id": "github", "shape": "branches", "color": "cool", "particles": 1200, "sway": 0.35, "kind": "link", "href": "https://github.com/lanezriel" },
-    { "id": "cv", "shape": "resume", "color": "warm", "particles": 1200, "sway": 0.35, "kind": "download", "href": "", "filename": "Dimitri-Delbrouck-CV.pdf" }
+    { "id": "cv", "shape": "resume", "color": "warm", "particles": 1200, "sway": 0.35, "kind": "download", "href": "/Dimitri-Delbrouck-CV.pdf", "filename": "Dimitri-Delbrouck-CV.pdf" }
   ]
 }
